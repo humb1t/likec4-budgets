@@ -48,7 +48,7 @@
     "smoke": "node dist/cli.js examples/shop -c examples/shop/likec4-budgets.json -q"
   },
   "dependencies": {
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "likec4": "1.60.0"
   },
   "devDependencies": {
